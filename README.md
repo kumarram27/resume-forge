@@ -72,26 +72,25 @@ Your resume is a single Markdown file with a YAML front matter block followed by
 
 ```yaml
 ---
-name: Alex Rivera
-title: Senior Software Engineer
-email: alex@example.com
-phone: "+1 (415) 555-0192"
-location: San Francisco, CA
-website: https://alexrivera.dev
-linkedin: https://linkedin.com/in/alexrivera
-github: https://github.com/alexrivera
+name: Kumar Boppana
+title: Software Engineer
+email: kumar@example.com
+location: India
+website: https://kumarram27.github.io
+linkedin: https://linkedin.com/in/kumarsatyasriram
+github: https://github.com/kumarram27
 
 # Optional labeled links. `text` is shown in the resume alongside its clickable URL.
 links:
   - text: Portfolio
-    url: https://alexrivera.dev
+    url: https://kumarram27.github.io
   - text: GitHub
-    url: https://github.com/alexrivera
+    url: https://github.com/kumarram27
 
 # Alternatively, use link text as mapping keys:
 # links:
-#   Portfolio: https://alexrivera.dev
-#   GitHub: https://github.com/alexrivera
+#   Portfolio: https://kumarram27.github.io
+#   GitHub: https://github.com/kumarram27
 #
 # The older `label` key is also supported in list entries.
 # Link labels and URLs are both printed, and the URL is clickable in the PDF.
@@ -119,10 +118,10 @@ font: inter
 ```markdown
 # Experience
 
-## Stripe
-**Staff Software Engineer**
-January 2022 – Present
-_San Francisco, CA_
+## Company
+**Software Engineer**
+January 2025 – Present
+_India_
 
 - Led architecture of an internal feature-flag platform serving 400M evaluations/day.
 - Reduced CI pipeline duration by 42 % with remote build caching.
@@ -144,7 +143,7 @@ _San Francisco, CA_
 
 ## AWS Certified Solutions Architect - Professional
 **Amazon Web Services**
-March 2023
+March 2024
 [https://aws.amazon.com/certification/](https://aws.amazon.com/certification/)
 ```
 

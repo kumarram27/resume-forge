@@ -5,7 +5,7 @@
 
 @page {
   size: letter;
-  margin: 0.55in 0.65in;
+  margin: 0.45in 0.65in;
 }
 
 *,
@@ -24,8 +24,8 @@ body {
   color: var(--text);
   background: #fff;
   font-family: var(--font-family);
-  font-size: 10.5pt;
-  line-height: 1.25;
+  font-size: 10.2pt;
+  line-height: 1.21;
 }
 
 a {
@@ -35,7 +35,7 @@ a {
 
 .resume-header {
   text-align: center;
-  margin: 0 0 11pt;
+  margin: 0 0 9pt;
 }
 
 .resume-header h1 {
@@ -46,20 +46,20 @@ a {
 }
 
 .contact-row {
-  font-size: 9.5pt;
-  line-height: 1.3;
+  font-size: 9.3pt;
+  line-height: 1.25;
 }
 
 .section {
-  margin: 0 0 10pt;
+  margin: 0 0 8pt;
 }
 
 .section h2 {
-  margin: 0 0 5pt;
+  margin: 0 0 4pt;
   padding: 0 0 1.5pt;
   border-bottom: 0.7pt solid #222;
-  font-size: 11.5pt;
-  line-height: 1.15;
+  font-size: 11pt;
+  line-height: 1.12;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.25pt;
@@ -67,7 +67,7 @@ a {
 }
 
 .entry {
-  margin: 0 0 7pt;
+  margin: 0 0 5pt;
 }
 
 .entry:last-child {
@@ -83,12 +83,12 @@ a {
 }
 
 .entry-heading strong {
-  font-size: 10.5pt;
+  font-size: 10.2pt;
 }
 
 .entry-subheading {
-  font-size: 10pt;
-  line-height: 1.25;
+  font-size: 9.8pt;
+  line-height: 1.2;
 }
 
 .date {
@@ -97,25 +97,25 @@ a {
 }
 
 ul {
-  margin: 3pt 0 0;
+  margin: 2pt 0 0;
   padding-left: 16pt;
 }
 
 li {
-  margin: 0 0 3pt;
+  margin: 0 0 2pt;
   padding-left: 1pt;
-  font-size: 10pt;
-  line-height: 1.24;
+  font-size: 9.8pt;
+  line-height: 1.2;
 }
 
 p {
-  margin: 2pt 0 4pt;
-  font-size: 10pt;
-  line-height: 1.25;
+  margin: 1.5pt 0 3pt;
+  font-size: 9.8pt;
+  line-height: 1.21;
 }
 
 .skill-row {
-  margin: 0 0 3pt;
+  margin: 0 0 2pt;
 }
 
 .project-tech {

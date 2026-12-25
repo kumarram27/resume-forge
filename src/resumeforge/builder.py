@@ -21,7 +21,7 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
         Keys:
           - resume_file   : str  - path to the resume Markdown file
           - output_dir    : str  - directory to write generated files into
-          - template      : str  - template name (default "modern")
+          - template      : str  - template name (default "jake")
           - accent_color  : str  - CSS hex color (default "#2563eb")
           - font          : str  - font choice (default "inter")
           - versioning    : bool - whether to also write a versioned copy
@@ -40,7 +40,7 @@ def run(config: dict[str, Any]) -> dict[str, Any]:
 
     resume_file = Path(config["resume_file"])
     output_dir = Path(config["output_dir"])
-    template = config.get("template", "modern")
+    template = config.get("template", "jake")
     accent_color = config.get("accent_color", "#2563eb")
     font = config.get("font", "inter")
     versioning = bool(config.get("versioning", False))

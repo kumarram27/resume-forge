@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ profile.name }} - Resume</title>
+  <link rel="stylesheet" href="jake.css" />
+  <style>:root { --font-family: {{ font_family }}; }</style>
+</head>
+<body>
+{% macro contact(text, href=None) %}{% if href %}<a href="{{ href }}">{{ text }}</a>{% else %}{{ text }}{% endif %}{% endmacro %}
+<header class="resume-header">
+  <h1>{{ profile.name }}</h1>
+  <div class="contact-row">
+    {% set contacts = [] %}
+    {% if profile.phone %}{% set _ = contacts.append((profile.phone, none)) %}{% endif %}
+    {% if profile.email %}{% set _ = contacts.append((profile.email, 'mailto:' ~ profile.email)) %}{% endif %}
+    {% if profile.location %}{% set _ = contacts.append((profile.location, none)) %}{% endif %}
+    {% if profile.website %}{% set _ = contacts.append(('Portfolio', profile.website)) %}{% endif %}
+    {% if profile.github %}{% set _ = contacts.append(('GitHub', profile.github)) %}{% endif %}
+    {% if profile.linkedin %}{% set _ = contacts.append(('LinkedIn', profile.linkedin)) %}{% endif %}
+    {% for link in profile.links %}{% set _ = contacts.append((link.label, link.url)) %}{% endfor %}
+    {% for item in contacts %}{% if not loop.first %}<span class="separator"> | </span>{% endif %}{{ contact(item[0], item[1]) }}{% endfor %}
+  </div>
+</header>
+
+{% if doc.education %}<section class="section"><h2>Education</h2>
+  {% for edu in doc.education %}<article class="entry">
+    <div class="entry-heading"><strong>{{ edu.institution }}</strong><span class="date">{{ edu.start }}{% if edu.end %} – {{ edu.end }}{% endif %}</span></div>
+    <div class="entry-subheading"><span><em>{{ edu.degree }}{% if edu.study_field %} in {{ edu.study_field }}{% endif %}</em></span><span>{% if edu.gpa %}GPA: {{ edu.gpa }}{% endif %}</span></div>
+    {% if edu.notes %}<ul>{% for note in edu.notes %}<li>{{ note }}</li>{% endfor %}</ul>{% endif %}
+  </article>{% endfor %}
+</section>{% endif %}
+
+{% if doc.experience %}<section class="section"><h2>Experience</h2>
+  {% for exp in doc.experience %}<article class="entry">
+    <div class="entry-heading"><strong>{{ exp.company }}</strong><span class="date">{{ exp.start }}{% if exp.end %} – {{ exp.end }}{% endif %}</span></div>
+    <div class="entry-subheading"><span><em>{{ exp.title }}</em></span><span><em>{{ exp.location }}</em></span></div>
+    {% if exp.bullets %}<ul>{% for bullet in exp.bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>{% endif %}
+  </article>{% endfor %}
+</section>{% endif %}
+
+{% if doc.projects %}<section class="section"><h2>Projects</h2>
+  {% for proj in doc.projects %}<article class="entry">
+    <div class="entry-heading"><strong>{% if proj.url %}<a href="{{ proj.url }}">{{ proj.name }}</a>{% else %}{{ proj.name }}{% endif %}</strong><span class="project-tech">{{ proj.tech | join(', ') }}</span></div>
+    {% if proj.description %}<p>{{ proj.description }}</p>{% endif %}
+    {% if proj.bullets %}<ul>{% for bullet in proj.bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>{% endif %}
+  </article>{% endfor %}
+</section>{% endif %}
+
+{% if doc.skills %}<section class="section"><h2>Technical Skills</h2>
+  {% for category, items in doc.skills.items() %}<p class="skill-row"><strong>{{ category }}:</strong> {{ items | join(', ') }}</p>{% endfor %}
+</section>{% endif %}
+
+{% if doc.summary %}<section class="section"><h2>Summary</h2><p>{{ doc.summary }}</p></section>{% endif %}
+{% if doc.certifications %}<section class="section"><h2>Certifications</h2>{% for cert in doc.certifications %}<p class="skill-row"><strong>{% if cert.url %}<a href="{{ cert.url }}">{{ cert.name }}</a>{% else %}{{ cert.name }}{% endif %}</strong>{% if cert.issuer %} — {{ cert.issuer }}{% endif %}{% if cert.date %} <span class="date">{{ cert.date }}</span>{% endif %}</p>{% endfor %}</section>{% endif %}
+{% for heading, items in doc.custom_sections.items() %}<section class="section"><h2>{{ heading }}</h2><ul>{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul></section>{% endfor %}
+</body>
+</html>

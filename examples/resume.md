@@ -16,7 +16,7 @@ links:
     url: https://github.com/alexrivera
 
 # ── Template / theming ─────────────────────────────────────────────────────
-template: modern
+template: jake
 accent_color: "#2563eb"
 font: inter          # inter | georgia | source-sans
 ---

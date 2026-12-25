@@ -18,7 +18,7 @@ inputs:
   template:
     description: 'Template name to use for rendering'
     required: false
-    default: 'modern'
+    default: 'jake'
   accent_color:
     description: 'CSS hex color used for section accents (e.g. #2563eb)'
     required: false

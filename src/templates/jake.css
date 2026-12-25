@@ -1,0 +1,22 @@
+:root { --font-family: 'Times New Roman', Georgia, serif; --text: #111; }
+@page { size: letter; margin: 0.55in 0.65in; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { color: var(--text); background: #fff; font-family: var(--font-family); font-size: 10pt; line-height: 1.19; }
+a { color: inherit; text-decoration: none; }
+.resume-header { text-align: center; margin: 0 0 8pt; }
+.resume-header h1 { margin: 0 0 2pt; font-size: 22pt; line-height: 1.08; font-weight: 700; }
+.contact-row { font-size: 9pt; line-height: 1.25; }
+.section { margin: 0 0 7pt; }
+.section h2 { margin: 0 0 3pt; padding: 0 0 1pt; border-bottom: 0.7pt solid #222; font-size: 11pt; line-height: 1.1; font-weight: 700; text-transform: uppercase; letter-spacing: 0.25pt; page-break-after: avoid; }
+.entry { margin: 0 0 4pt; }
+.entry-heading, .entry-subheading { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+.entry-heading strong { font-size: 10pt; }
+.entry-subheading { font-size: 9.5pt; }
+.date { white-space: nowrap; text-align: right; }
+ul { margin: 1.5pt 0 0; padding-left: 15pt; }
+li { margin: 0 0 1.5pt; padding-left: 1pt; font-size: 9.4pt; line-height: 1.17; }
+p { margin: 1pt 0 2pt; font-size: 9.5pt; }
+.skill-row { margin: 0 0 1.5pt; }
+.project-tech { font-size: 9pt; font-style: italic; text-align: right; }
+@media print { a { color: inherit; } .entry-heading, .entry-subheading { break-inside: avoid; } li { break-inside: avoid; } }

@@ -35,6 +35,7 @@ jobs:
         with:
           resume_file: resume.md
           output_dir: resume-output
+          template: jake
           accent_color: '#2563eb'
           font: inter
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -48,7 +49,7 @@ jobs:
 |---|---|---|
 | `resume_file` | Path to the resume Markdown file (relative to repo root) | `resume.md` |
 | `output_dir` | Directory where generated files are written | `resume-output` |
-| `template` | Template name | `modern` |
+| `template` | Template name (`jake` or `modern`) | `jake` |
 | `accent_color` | CSS hex color for section accents | `#2563eb` |
 | `font` | Font family - `inter`, `georgia`, or `source-sans` | `inter` |
 | `versioning` | Also save a timestamped copy in `<output_dir>/versions/` | `false` |
@@ -156,8 +157,7 @@ March 2024
 | Name | Description |
 |---|---|
 | `modern` | Minimal, single-column, black-and-white layout with labeled, clickable contact and project links |
-
-More templates are planned for Phase 2.
+| `jake` | Compact, black-and-white, single-column layout with centered contact header, uppercase ruled section headings, and right-aligned dates |
 
 The `modern` template is intentionally black and white; `accent_color` is retained as an action input for compatibility.
 

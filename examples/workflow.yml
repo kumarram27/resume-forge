@@ -43,8 +43,8 @@ jobs:
           output_dir: resume-output
 
           # Visual options
-          template: modern
-          accent_color: '#2563eb'   # any CSS hex color
+          template: jake
+          accent_color: '#2563eb'
           font: inter               # inter | georgia | source-sans
 
           # Set to 'true' to also save a timestamped versioned copy in

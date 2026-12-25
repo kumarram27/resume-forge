@@ -588,7 +588,7 @@ def parse_file(path: str | Path) -> ResumeDocument:
     body: str = post.content
 
     profile = _build_profile(meta)
-    template = meta.get("template", "modern")
+    template = meta.get("template", "jake")
     accent_color = meta.get("accent_color", "#2563eb")
     font = meta.get("font", "inter")
 

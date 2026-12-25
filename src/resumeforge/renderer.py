@@ -33,7 +33,7 @@ def render_html(doc: ResumeDocument, template_name: str | None = None) -> str:
     str
         Complete HTML document ready to be fed to WeasyPrint.
     """
-    name = template_name or doc.template or "modern"
+    name = template_name or doc.template or "jake"
     template_file = f"{name}.html"
 
     env = Environment(
